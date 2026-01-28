@@ -25,7 +25,7 @@ install_php() {
   for i in "${dirs[@]}"; do
     local p="/etc/php/$version/$i"
     _update_php_assertion "$p/php.ini"
-    sudo ln -sf "$shared_conf_path/laravel.ini" "$p/conf.d/00-laravel.ini"
+    sudo cp "$shared_conf_path/laravel.ini" "$p/conf.d/00-laravel.ini"
     #    sudo ln -sf "$shared_conf_path/xdebug.ini" "$p/conf.d/00-xdebug.ini"
   done
 

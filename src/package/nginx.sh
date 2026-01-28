@@ -26,9 +26,9 @@ function pkg::nginx::install {
   sudo rm /etc/nginx/nginx.conf
   sudo cp "$config_path/nginx.conf" /etc/nginx/nginx.conf
   sudo rm -f "/etc/nginx/sites-available/default"
-  sudo ln -sf "$config_path/default" "/etc/nginx/sites-enabled/default"
+  sudo cp "$config_path/default" "/etc/nginx/sites-enabled/default"
 #  sudo ln -sf "$config_path/conf.d"/* "/etc/nginx/conf.d"
-  sudo ln -sf "$CONFIG_PATH/nginx/snippets"/* "/etc/nginx/snippets"
+  sudo cp -a "$CONFIG_PATH/nginx/snippets"/* "/etc/nginx/snippets"
 
   sudo systemctl enable nginx
 
