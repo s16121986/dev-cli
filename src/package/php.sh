@@ -8,7 +8,7 @@ pkg::php::is_installed() {
 }
 
 pkg::php::install() {
-  local versions=("8.3" "8.4" "8.5")
+  local versions=("8.3" "8.4" "8.5" "8.6")
 
   io::title "Choose PHP version to install:"
 

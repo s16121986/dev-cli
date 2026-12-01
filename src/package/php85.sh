@@ -8,7 +8,7 @@ function pkg::php85::is_installed {
 }
 
 function pkg::php85::install {
-  if pkg::php84::is_installed; then
+  if pkg::php85::is_installed; then
     io::line "PHP$version package already installed"
     return
   fi
